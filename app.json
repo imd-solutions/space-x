@@ -1,18 +1,19 @@
 {
   "expo": {
-    "name": "spacex-app",
+    "name": "SpaceX App",
     "slug": "spacex-app",
     "version": "1.0.0",
+    "developmentClient": true,
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "bundleIdentifier": "com.premiereducation.spacexapp",
       "supportsTablet": true
     },
     "android": {
@@ -20,10 +21,11 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.premiereducation.spacexapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "platforms": ["ios", "android", "web"]
   }
 }
